@@ -25,6 +25,10 @@ Material 3
 Android Studio
 <img width="967" height="518" alt="image" src="https://github.com/user-attachments/assets/60bbf860-46a4-4eec-9ad8-d205b63aa09b" />
 <img width="879" height="751" alt="image" src="https://github.com/user-attachments/assets/b4253766-94d3-4802-9075-37c5ed2ec0e1" />
+
+outputs 
+<img width="1907" height="1070" alt="image" src="https://github.com/user-attachments/assets/88392d03-fe2e-470f-ad6a-f59114c0b32f" />
+
 ▶️ How to Run
 
 Clone the repository
